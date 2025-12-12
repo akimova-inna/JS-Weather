@@ -1,0 +1,86 @@
+body {
+    background-image: url('https://plus.unsplash.com/premium_photo-1680742443429-29c93d33138a?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c2t5fGVufDB8fDB8fHww');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    font-family: 'Roboto', sans-serif;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+#input {
+
+border-radius: 20px;
+border: 3px solid #e6f0ac;
+padding: 15px;
+font-size: 20px;
+
+}
+
+#input:focus {
+    background-color: #fff;
+}
+
+#when-where {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#city {
+    color: #fff;
+    font-size: 45px;
+}
+
+#date {
+    color: #fff;
+    font-size: 24px;
+}
+#now {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+#temperature {
+    color: #fff;
+    font-size: 110px;
+    font-weight: bold;
+    text-shadow: 5px 10px black;
+    margin: 0;
+}
+#feelsLike {
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#conditions {
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+}
+#conditions {
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+}
+#variations {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+}
